@@ -29,6 +29,7 @@
 | `performer_id`       | integer   |                                |
 | `list_id`            | integer   | not null, indexed, foreign key |
 | `parent_id`          | integer   |                                |
+| `complete`           | boolean   |not null, default: false        |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
