@@ -6,6 +6,6 @@ Welcome to the Checkoff wiki!
 
 * [MVP List](hhttps://github.com/RawBData/Checkoff/wiki/MVP-List "Checkoff")
 * [Schema](https://github.com/RawBData "Checkoff")
-* [Sample State](https://github.com/RawBData "Checkoff")
+* [Sample State](https://github.com/RawBData/Checkoff/wiki/Sample-State "Checkoff")
 * [Frontend routes and components](https://github.com/RawBData "Checkoff")
 * [Backend routes](https://github.com/RawBData "Checkoff")
