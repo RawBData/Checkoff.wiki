@@ -41,10 +41,12 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null, indexed              |
-| `author_id`          | integer   | not null, primary key          |
-| `list_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
+
++ `id` references `tags`
++ index on `task_id`
++ index on `title`
 
 ## `Taggings`
 | column name          | data type | details                        |
@@ -54,3 +56,7 @@
 | `tag_id`             | string    | not null, indexed              |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
+
++ `id` references `tagging`
++ index on `task_id`
++ index on `tag_id`
