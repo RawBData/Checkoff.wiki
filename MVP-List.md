@@ -1,6 +1,6 @@
 # MVP List
 
-***Checkoff**, a "Remember the Milk" clone, is a to do list/organizer/calendar that allows users to create task (and subtasks) with tags and reminders.
+***Checkoff***, a "Remember the Milk" clone, is a to do list/organizer/calendar that allows users to create task (and subtasks) with tags and reminders.
 
 
 ### 1. Hosting on Heroku (1 day)
