@@ -3,13 +3,13 @@
 ***Checkoff***, a "Remember the Milk" clone, is a to do list/organizer/calendar that allows users to create task (and subtasks) with tags and reminders.
 
 
-### 1. Hosting on Heroku (1 day)
+### 1. Hosting on Heroku (.5 day)
 
 ### 2. New account creation, login, and guest/demo login (2 days)
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
 
-### 3. Tasks (3 days)
+### 3. Tasks (2 days)
   Logged in users can... 
   + create Tasks
   + create subtasks
@@ -27,4 +27,4 @@
 ### 6. Users can assign other users the task (1 day)
   + Users can search for other users to assign them the task
 
-### 7. Production README (1 day)
+### 7. Production README (.5 day)
