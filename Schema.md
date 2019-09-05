@@ -13,10 +13,17 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `username, unique: true`
-+ index on `email, unique: true`
-+ index on `session_token, unique: true`
-  
+## `Lists`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `user_id`            | integer   | not null, indexed              |
+| `title`              | string    | not null, indexed              |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `user_id` references `users id`  
+
 ## `Tasks`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
@@ -33,9 +40,19 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `id` references `tasks`
-+ index on `author_id`
-+ index on `title`
++ `author_id` references `users id`
+
+## `Listtasks`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `task_id`            | integer   | not null, indexed              |
+| `list_id`            | integer   | not null, indexed              |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `task_id` references `tasks id`
++ `list_id` references `lists id`
 
 ## `Tags`
 | column name          | data type | details                        |
@@ -45,19 +62,15 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `id` references `tags`
-+ index on `task_id`
-+ index on `title`
 
 ## `Taggings`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `task_id`            | string    | not null, indexed              |
-| `tag_id`             | string    | not null, indexed              |
+| `task_id`            | integer   | not null, indexed              |
+| `tag_id`             | integer   | not null, indexed              |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `id` references `tagging`
-+ index on `task_id`
-+ index on `tag_id`
++ `task_id` references 'tasks id'
++ `tag_id` references 'tag id'
