@@ -9,22 +9,25 @@
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
 
-### 3. Tasks (2 days)
-  Logged in users can... 
+### 3. Tasks (1.5 days)
   + create Tasks
   + create subtasks
   + view a list of Tasks
-  + create a list of tasks
   + can edit existing Tasks
 
-### 4. Tags (2 days)
-  + Logged in users can 'Tag' Tasks
-  + The tags are displayed for each Task
+### 4. Lists (1.5 days)
+  + create Lists
+  + view a list of Lists
+  + can edit existing Lists
+  + can add tasks to a list
 
-### 5. Dashboard and Profile (2 day)
-  + Users have a private dashboard of lists and tasks
+### 5. List Summary (1 days)
+  + gives a breakdown of time spent, number of tasks, and number complete
 
-### 6. Users can assign other users the task (1 day)
-  + Users can search for other users to assign them the task
+### 6. Search (1 days) 
+  + Search the tasks for keywords
 
-### 7. Production README (.5 day)
+### 7. Sub-Tasks (2 days)
+  + create sub-tasks for tasks
+
+### 8. Production README (.5 day)
