@@ -13,7 +13,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-## `Lists`
+## `lists`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -24,7 +24,7 @@
 
 + `user_id` references `users id`  
 
-## `Tasks`
+## `tasks`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -42,7 +42,7 @@
 
 + `author_id` references `users id`
 
-## `Listtasks`
+## `list_tasks`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -54,7 +54,7 @@
 + `task_id` references `tasks id`
 + `list_id` references `lists id`
 
-## `Tags`
+## `tags`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -63,7 +63,7 @@
 | `updated_at`         | datetime  | not null                       |
 
 
-## `Taggings`
+## `taggings`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
