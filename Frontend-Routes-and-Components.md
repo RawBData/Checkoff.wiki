@@ -14,7 +14,7 @@ The routes, defined in `App`, will render components between `NavBar` and `Foote
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/tasks`
++ `/list`
   + `List`
     + `Tasks`
         + `Tasks`
