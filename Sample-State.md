@@ -6,30 +6,30 @@
         id: 1,
         title: "Walk the dog",
         notes: "around the block 5 times",
-        start_date: 9-1-2019,
-        due_date: 9-2-2019,
-        author_id: 1,
-        list_id: 1,
+        startDate: 9-1-2019,
+        dueDate: 9-2-2019,
+        authorId: 1,
+        listId: 1,
         completed: false
       },
       2: {
         id: 1,
         title: "Wash the car",
         notes: "inside and out",
-        start_date: 9-7-2019,
-        due_date: 9-7-2019,
-        author_id: 1,
-        list_id: 1,
+        startDate: 9-7-2019,
+        dueDate: 9-7-2019,
+        authorId: 1,
+        listId: 1,
         completed: true
       },
       3: {
         id: 1,
         title: "Go to the dentist",
         notes: "make appointment",
-        start_date: null,
-        due_date: 10-2-2019,
-        author_id: 2,
-        list_id: 2,
+        startDate: null,
+        dueDate: 10-2-2019,
+        authorId: 2,
+        listId: 2,
         completed: false
       },
     },
@@ -62,18 +62,18 @@
     taggings: {
       1:{
         id:1,
-        task_id:1,
-        tag_id:1
+        taskId:1,
+        tagId:1
       },
       2:{
         id:2,
-        task_id:2,
-        tag_id:2
+        taskId:2,
+        tagId:2
       },
       3:{
         id:3,
-        task_id:1,
-        tag_id:3
+        taskId:1,
+        tagId:3
       }
     }
   },
@@ -82,7 +82,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Task cannot be blank"],
+    taskForm: ["Task cannot be blank"],
   },
   session: { currentUserId: 1 }
 }
