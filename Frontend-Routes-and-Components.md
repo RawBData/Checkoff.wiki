@@ -18,8 +18,10 @@ The routes, defined in `App`, will render components between `NavBar` and `Foote
   + `List`
     + `Tasks`
         + `Task`
++ `/list/new`
+    + `listForm`
 + `/list/:listId/edit`
-    + `listEdit`
+    + `listForm`
 + `/tasks/new`
   + `TaskForm`
 + `/tasks/:taskId`
