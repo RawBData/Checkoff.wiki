@@ -14,19 +14,19 @@
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
-### `list`
-+ `GET /api/list` - returns lists
-+ `GET /api/list/:id` - returns list
-+ `POST /api/list` - creates a list
-+ `PATCH /api/list/:id` - edit a list
-+ `DELETE /api/list/:id` - remove a list
+### `lists`
++ `GET /api/lists` - returns lists
++ `GET /api/lists/:id` - returns list
++ `POST /api/lists` - creates a list
++ `PATCH /api/lists/:id` - edit a list
++ `DELETE /api/lists/:id` - remove a list
 
 ### `tasks`
-+ `GET /api/list/:id/tasks` - returns tasks
-+ `GET /api/list/:id/tasks/:id` - returns task
++ `GET /api/lists/:lists_id/tasks` - returns tasks
++ `GET /api/lists/:lists_id/tasks/:id` - returns task
 + `POST /api/tasks` - creates a task
-+ `PATCH /api/list/:list_id/tasks/:id` - edit a task
-+ `DELETE /api/list/:list_id/tasks/:id` - remove a task
++ `PATCH /api/lists/:lists_id/tasks/:id` - edit a task
++ `DELETE /api/lists/:lists_id/tasks/:id` - remove a task
 
 ### `tag`
 + `GET /api/tag` - returns tag
