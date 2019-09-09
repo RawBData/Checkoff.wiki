@@ -36,5 +36,5 @@
 + `DELETE /api/tag/:id` - remove a tag
 
 ### `taggings`
-+ `POST /api/tagging` - creates a task
-+ `DELETE /api/tagging/:id` - remove a task
++ `POST /api/tagging` - creates tag to task reference
++ `DELETE /api/tagging/:id` - removes tag to task reference
