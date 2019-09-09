@@ -14,10 +14,12 @@ The routes, defined in `App`, will render components between `NavBar` and `Foote
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/list`
++ `/list/:listId`
   + `List`
     + `Tasks`
-        + `Tasks`
+        + `Task`
++ `/list/:listId/edit`
+    + `listEdit`
 + `/tasks/new`
   + `TaskForm`
 + `/tasks/:taskId`
