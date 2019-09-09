@@ -25,12 +25,16 @@
 + `GET /api/list/:id/tasks` - returns tasks
 + `GET /api/list/:id/tasks/:id` - returns task
 + `POST /api/tasks` - creates a task
-+ `PATCH /api/list/:id/tasks/:id` - edit a task
-+ `DELETE /api/list/:id/tasks/:id` - remove a task
++ `PATCH /api/list/:list_id/tasks/:id` - edit a task
++ `DELETE /api/list/:list_id/tasks/:id` - remove a task
 
 ### `tag`
 + `GET /api/tag` - returns tag
-+ `GET /api/tag/:id` - returns task
-+ `POST /api/tag` - creates a task
-+ `PATCH /api/tag/:id` - edit a task
-+ `DELETE /api/tag/:id` - remove a task
++ `GET /api/tag/:id` - returns tag
++ `POST /api/tag` - creates a tag
++ `PATCH /api/tag/:id` - edit a tag
++ `DELETE /api/tag/:id` - remove a tag
+
+### `taggings`
++ `POST /api/tagging` - creates a task
++ `DELETE /api/tagging/:id` - remove a task
