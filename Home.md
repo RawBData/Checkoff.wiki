@@ -2,7 +2,7 @@
 Welcome to the Checkoff wiki!
 
 # Checkoff Design Documents
-[Checkoff Live](https://github.com/RawBData "Checkoff")
+[Checkoff Live](https://checkoff-rem-the-milk.herokuapp.com/#/ "Checkoff")
 
 * [MVP List](https://github.com/RawBData/Checkoff/wiki/MVP-List "MVP")
 * [Schema](https://github.com/RawBData/Checkoff/wiki/Schema "Schema")
