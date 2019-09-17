@@ -30,11 +30,11 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null, indexed              |
 | `notes`              | text      |                                |
-| `start_date`         | date      | not null, indexed              |
-| `due_date`           | date      | not null, indexed              |
+| `start_date`         | date      |                                |
+| `due_date`           | date      |                                |
 | `author_id`          | integer   | not null, primary key          |
 | `performer_id`       | integer   |                                |
-| `list_id`            | integer   | not null, indexed, foreign key |
+| `list_id`            | integer   |                                |
 | `parent_id`          | integer   |                                |
 | `complete`           | boolean   |not null, default: false        |
 | `created_at`         | datetime  | not null                       |
