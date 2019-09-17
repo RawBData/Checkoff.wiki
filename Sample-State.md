@@ -1,7 +1,7 @@
 ```js
 {
   entities: {
-    Tasks: {
+    tasks: {
       1: {
         id: 1,
         title: "Walk the dog",
